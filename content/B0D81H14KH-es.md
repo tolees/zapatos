@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Clarks Collection Sandals, Jaylan Ray, Black Leather, 6 (Women)
 - Flexibles
 - Aspecto y tacto clásicos
 - Cojín suave
-- Clarks Collection Sandals, Jaylan Ray, Black Leather, 6 (Women)
 - Alta calidad
 
 [🛒 Comprar!!!]({{< param buyurl >}})

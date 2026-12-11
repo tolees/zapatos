@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Alta calidad
 - Clarks Shoes, Hana Sun, Tan Leather, 5 (Women)
-- Flexibles
 - Cojín suave
+- Flexibles
 - Aspecto y tacto clásicos
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

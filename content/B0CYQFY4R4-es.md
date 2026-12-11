@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Forro de microfibra
-- Tacón de bloque
-- Sandalias para mujer
 - Suela softlight
+- Tacón de bloque
+- Forro de microfibra
+- Sandalias para mujer
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CYQFY4R4{{</world>}}

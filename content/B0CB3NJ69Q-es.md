@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Presentan detalles distintivos de la marca
 - Artículo de marca Clarks
+- Presentan detalles distintivos de la marca
 - Los zapatos pueden combinar con multitud de conjuntos
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Material de la suela De goma
 - Tipo de tacón Plano
+- Material de la suela De goma
 - Tipo de cierre Hebilla
 - Material principal Sintético
 - Altura Tacón Bajo (de 1 A 3 cm)

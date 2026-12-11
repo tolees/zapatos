@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Caucho
-- Punta redonda
-- Adjuntar
 - Sintético
+- Caucho
 - Plano
+- Adjuntar
+- Punta redonda
 - Tanga
 
 [🛒 Aquí!!!]({{< param buyurl >}})

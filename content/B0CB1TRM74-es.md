@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Resistente al agua
 - Ligeras
+- Resistente al agua
 - Detalle del logotipo
 
 [🛒 Comprar!!!]({{< param buyurl >}})

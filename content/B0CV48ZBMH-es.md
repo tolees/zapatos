@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Zapatos negros estilo Mary Jane efecto charol con tacón, punta cuadrada y talón abierto
 - Altura tacón 5,5 cm
 - Planta de piel transpirable y acolchada, piso de caucho y cierres regulables
-- Zapatos negros estilo Mary Jane efecto charol con tacón, punta cuadrada y talón abierto
 - Punta cuadrada y talón abierto
 
 [🛒 Aquí!!!]({{< param buyurl >}})

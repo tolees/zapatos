@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Bota tipo cowboy
-- cierre cremallera
 - Plantilla acolchada
+- cierre cremallera
+- Bota tipo cowboy
 - Altura tacón: 5,5cm
 
 [🛒 Comprar!!!]({{< param buyurl >}})

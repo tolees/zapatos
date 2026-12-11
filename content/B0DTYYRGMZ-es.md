@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- punta afilada
 - Altura tacón: 3 cm
+- punta afilada
 - plantilla acolchada
 - Zapato de salón efecto charol
 

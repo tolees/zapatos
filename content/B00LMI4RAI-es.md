@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Soporte para el arco anatómico
 - Suela intermedia de doble densidad para mayor sujeción y confort ligero
 - Correa con forro de suave poliéster
+- Soporte para el arco anatómico
 - Separador de dedos doble
 - Parte superior en loneta lavada con bordes deshilachados
 

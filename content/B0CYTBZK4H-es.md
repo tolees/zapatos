@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Suela sintética
 - Forro textil
 - Empeine textil
-- Forro textil
-- Suela sintética
-- Plantilla Cloudfoam Comfort
 - Horma clásica
+- Plantilla Cloudfoam Comfort
+- Forro textil
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CYTBZK4H{{</world>}}

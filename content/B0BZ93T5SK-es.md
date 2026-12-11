@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Skechers y detalle del logotipo de GO WALK
 - Ligeras
 - Estilo atlético de encaje elástico
+- Skechers y detalle del logotipo de GO WALK
 - Parte superior de malla
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

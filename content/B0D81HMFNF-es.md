@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Alta calidad
 - Clarks Sandals, Tuscan Cross, Mauve Suede, 3 (Women)
+- Alta calidad
 - Cojín suave
 - Aspecto y tacto clásicos
 - Flexibles

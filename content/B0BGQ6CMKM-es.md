@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Adjuntar
 - Tanga
 - Caucho
-- Adjuntar
 - Punta redonda
 - Sintético
 
