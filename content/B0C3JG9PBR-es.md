@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Forro textil
-- Cierre de cordones
 - Horma clásica
+- Cierre de cordones
 - Puntera reforzada
 
 [🛒 Comprar!!!]({{< param buyurl >}})

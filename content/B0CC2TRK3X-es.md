@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Alta calidad
-- Clarks Sandals, Orinoco Cross, Black Leather, 4 (Women)
-- Aspecto y tacto clásicos
-- Flexibles
 - Cojín suave
+- Flexibles
+- Clarks Sandals, Orinoco Cross, Black Leather, 4 (Women)
+- Alta calidad
+- Aspecto y tacto clásicos
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CC2TRK3X{{</world>}}

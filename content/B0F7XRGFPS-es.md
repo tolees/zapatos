@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Forro textil
-- Cierre de cordones
 - Corte clásico
+- Cierre de cordones
 - Empeine de piel y material sintético
 
 [🛒 Visítala!!!]({{< param buyurl >}})

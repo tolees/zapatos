@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- super ligero
 - Material : piel
 - bailarian total black
+- super ligero
 - plantilla acolchada
 
 [🛒 Visítala!!!]({{< param buyurl >}})

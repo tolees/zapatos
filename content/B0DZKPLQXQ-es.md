@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- OB E FO SR, EN ISO 20347:2026
-- Tejido elástico sin cordones con suela antideslizante
-- Plantilla de espuma viscoelástica
 - Sin atar, tejido elástico
+- OB E FO SR, EN ISO 20347:2026
+- Plantilla de espuma viscoelástica
+- Tejido elástico sin cordones con suela antideslizante
 - Antideslizante
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Diseño elegante
 - Cómodo y ligero
+- Diseño elegante
 - Fabricado con prácticas sostenibles
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

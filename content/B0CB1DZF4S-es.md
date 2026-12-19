@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Bruno Marc Botas Hombre Antideslizante Botines Trekking Aire Libre Zapatos Repelente al Agua para Primavera Otoño MARRÓN SBSB226M-1 Talla 43EU/9.5US'
-date: 2026-11-14 20:02:27
+date: 2026-12-18 20:02:32
 image: 'https://m.media-amazon.com/images/I/41-rW0ZjmdL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

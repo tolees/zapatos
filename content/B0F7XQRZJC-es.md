@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Forro textil
 - Empeine textil
+- Forro textil
 - Corte clásico
 
 [🛒 Visítala!!!]({{< param buyurl >}})

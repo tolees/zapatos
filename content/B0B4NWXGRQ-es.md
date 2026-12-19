@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Material interior: sintético
-- Sin cordones
 - Material exterior: poliéster
+- Sin cordones
+- Material interior: sintético
 - Suela: goma
 
 [🛒 Comprar!!!]({{< param buyurl >}})

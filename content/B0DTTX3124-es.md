@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Cómoda y fashion
 - Resistente al agua
 - Suela antideslizante
-- Cómoda y fashion
 - Bota de agua
 
 [🛒 Comprar!!!]({{< param buyurl >}})

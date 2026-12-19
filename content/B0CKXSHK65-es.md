@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Empeine textil
 - Forro textil
 - Mediasuela Cloudfoam Walk
+- Empeine textil
 - Horma clásica
 - Suela Adiwear
 

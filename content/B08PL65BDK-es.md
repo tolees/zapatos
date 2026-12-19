@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Transpirable
-- Material exterior: Cuero
 - Revestimiento: Sintético
+- Material exterior: Cuero
 - Flexibilidad
 - Fácil de llevar para un confort optimo
 

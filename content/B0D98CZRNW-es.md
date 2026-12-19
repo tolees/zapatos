@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- __Plantilla: goma espuma de EVA reciclada
 - Forro sintético: __ Forro sintético
 - Suela exterior: goma espuma de EVA reciclada
+- __Plantilla: goma espuma de EVA reciclada
 - Detalles del material exterior: __ correas TR
 - Tejido: material exterior sintético
 

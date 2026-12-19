@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Flexibles
 - Clarks Collection Sandals, Nerisa West, Black Nubuck, 6,5 (Women)
-- Aspecto y tacto clásicos
 - Alta calidad
+- Aspecto y tacto clásicos
 - Cojín suave
 
 [🛒 Comprar!!!]({{< param buyurl >}})

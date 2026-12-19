@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Talla: 39
 - departam_x: HOMBRE
 - familia_x: SNEAKERS
 - Sneakers Skechers Track-scloric Hombre Negro-negro
-- Talla: 39
 - tacon_x: PLANO
 
 [🛒 Visítala!!!]({{< param buyurl >}})

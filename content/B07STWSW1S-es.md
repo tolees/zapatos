@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Forma del tacón: plano
 - Material interior: sintético
 - Cierre: pull-on
-- Forma del tacón: plano
 - Suela: goma
 - Material exterior: sintético
 

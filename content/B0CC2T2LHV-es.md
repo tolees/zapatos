@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Alta calidad
 - Aspecto y tacto clásicos
-- Flexibles
 - Clarks Sandals, Serina35 Cross, Black, 7,5 (Women)
+- Flexibles
+- Alta calidad
 - Cojín suave
 
 [🛒 Visítala!!!]({{< param buyurl >}})
