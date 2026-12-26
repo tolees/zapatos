@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Clarks Sandals, Ezoria Mae, Navy Leather, 6,5 (Women)
-- Flexibles
 - Aspecto y tacto clásicos
 - Alta calidad
+- Flexibles
 - Cojín suave
 
 [🛒 Aquí!!!]({{< param buyurl >}})

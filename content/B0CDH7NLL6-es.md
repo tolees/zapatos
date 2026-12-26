@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Calcetín y forro de cuero transpirable
 - Clarks Collection Sandals, Wesley Sun, Beeswax Leather, 9 (Men)
-- Ajuste personalizado
 - Plantilla de espuma de alto rebote que ofrece comodidad duradera
+- Ajuste personalizado
 - Suela de goma antideslizante
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

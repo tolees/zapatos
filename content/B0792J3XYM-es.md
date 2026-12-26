@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Material superior: __ Empeine de goma con pin de metal oxidado
 - Plantilla de goma texturizada
+- Material superior: __ Empeine de goma con pin de metal oxidado
 - Suela exterior: suela de goma
 
 [🛒 Aquí!!!]({{< param buyurl >}})

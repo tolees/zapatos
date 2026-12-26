@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Entresuela con detalle de perno y zigzag
 - Parte superior de malla y sintética
-- Suela de tracción flexible
 - Skechers Detalle del logotipo
+- Suela de tracción flexible
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BN6YQSKW{{</world>}}

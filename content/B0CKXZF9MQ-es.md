@@ -29,12 +29,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Forro textil
-- Puntera reforzada
+- Cierre de cordones
+- Empeine textil
 - Forro textil
 - Horma clásica
 - Suela de goma
-- Cierre de cordones
-- Empeine textil
+- Puntera reforzada
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CKXZF9MQ{{</world>}}

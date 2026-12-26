@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Plantilla acolchada
 - Altura tacón: 5,5cm
+- Plantilla acolchada
 - cierre cremallera
 - Bota tipo cowboy
 

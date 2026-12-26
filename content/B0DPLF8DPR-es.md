@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Zapatos cómodos
 - Zapatos de moda
 - Vegano
 - TOUCH-IT
 - Serpiente
-- Zapatos cómodos
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DPLF8DPR{{</world>}}

@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Paquete: bolsa de plástico y colgador
 - Footbed: Textured Rubber
+- Paquete: bolsa de plástico y colgador
 - Superior: goma con pin Roxy de metal
 - Suela exterior: goma
 

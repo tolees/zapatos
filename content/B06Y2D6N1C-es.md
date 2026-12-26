@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Sandalias de verano
-- Cierre: sintético
-- Colección: Primavera-Verano 20
 - Piel: Cuero liso
+- Sandalias de verano
+- Colección: Primavera-Verano 20
 - Material: 95% piel, 5% sintético
+- Cierre: sintético
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B06Y2D6N1C{{</world>}}

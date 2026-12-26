@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Material interior: sintético
 - Suela: Caucho
+- Material interior: sintético
 - Material exterior: poliéster
 
 [🛒 Aquí!!!]({{< param buyurl >}})

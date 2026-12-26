@@ -31,9 +31,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 - Contiene al menos un 20% de material reciclado
 - Horma clásica
 - Forro textil
-- Empeine de ante
 - Suela de goma vulcanizada
 - Mediasuela con amortiguación
+- Empeine de ante
 - Cierre de cordones
 - Suela de goma vulcanizada
 

@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Flexibles
 - Piel transpirable
-- Cojín suave
 - Aspecto y tacto clásicos
+- Cojín suave
+- Flexibles
 - Alta calidad
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Cojín suave
 - Alta calidad
 - Aspecto y tacto clásicos
-- Cojín suave
 - Clarks Cloudsteppers Sandals, Arla Wave, Beige Combi, 6,5 (Women)
 - Flexibles
 

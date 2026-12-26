@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Lavable a máquina
+- Slip-Ins
 - Vegano
 - Espuma de lujo
-- Slip-Ins
+- Lavable a máquina
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DDQ7Q3DF{{</world>}}

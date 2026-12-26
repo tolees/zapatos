@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Flexibilidad
-- Transpirable
 - Fácil de llevar para un confort optimo
+- Transpirable
+- Flexibilidad
 - Revestimiento: Sintético
 - Material exterior: Cuero
 

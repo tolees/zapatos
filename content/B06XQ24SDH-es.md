@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Diseño ligero y flexible que ofrece comodidad
-- Transpirable
-- Flexibilidad
 - Fácil de llevar para un confort optimo
+- Flexibilidad
+- Transpirable
 - Forma anatómica que se adapta a tus pies
 
 [🛒 Comprar!!!]({{< param buyurl >}})

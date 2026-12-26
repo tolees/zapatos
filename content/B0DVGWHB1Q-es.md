@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Planta de piel transpitable y acolchada
 - Piso es de caucho
 - Zapatos estilo Mary Jane con tacón, punta cuadrada y cierres regulables
-- Planta de piel transpitable y acolchada
 - Altura tacón 5,5 cm
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

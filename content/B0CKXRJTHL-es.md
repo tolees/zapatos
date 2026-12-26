@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- RAIN.RDY
 - Mediasuela de EVA
-- Lengüeta reforzada
 - Horma clásica
-- Cierre de cordones
 - Empeine textil con puntera reforzada
+- Cierre de cordones
+- RAIN.RDY
+- Lengüeta reforzada
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0CKXRJTHL{{</world>}}

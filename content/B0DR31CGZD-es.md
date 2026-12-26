@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Plantilla moldeada y cómoda que ofrece una amortiguación duradera
 - Suela ligera de EVA que absorbe los impactos
 - Los cordones dan un aspecto clásico y un pie personalizado
+- Plantilla moldeada y cómoda que ofrece una amortiguación duradera
 - Detalles de ribete de cuero resistente
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

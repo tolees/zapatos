@@ -28,13 +28,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Horma clásica
 - Suela sintética
-- Forro textil
-- Plantilla moldeada
-- Diseño fácil de poner y quitar
 - Mediasuela Cloudfoam
+- Diseño fácil de poner y quitar
+- Plantilla moldeada
+- Forro textil
 - Parte superior sintética
+- Horma clásica
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09HZPWKCN{{</world>}}

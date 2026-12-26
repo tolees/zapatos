@@ -29,10 +29,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Sintético
-- Plano
-- Tanga
 - Punta redonda
 - Adjuntar
+- Tanga
+- Plano
 - Caucho
 
 [🛒 Visítala!!!]({{< param buyurl >}})
