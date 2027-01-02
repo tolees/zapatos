@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Fácil de usar
-- Producto de alta calidad
 - De la marca: NIKE
+- Producto de alta calidad
+- Fácil de usar
 - Producto practico
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

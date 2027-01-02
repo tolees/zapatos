@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Particularidad: ligero, transpirable
 - Marca: AEKYIWL
+- Particularidad: ligero, transpirable
 - Estilo: Zapatillas de caña baja
 
 [🛒 Comprar!!!]({{< param buyurl >}})

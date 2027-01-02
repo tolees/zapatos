@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Revolucionarias plantillas de espuma literide
 - Silueta de dos correas
+- Revolucionarias plantillas de espuma literide
 - Base ligera Croslite
 
 [🛒 Comprar!!!]({{< param buyurl >}})

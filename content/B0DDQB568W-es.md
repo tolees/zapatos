@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Lavable a máquina
+- Slip-Ins
 - Ultra Go
 - Tecnología Goga Mat
-- Slip-Ins
+- Lavable a máquina
 - Plantilla Goga Mat contorneada
 
 [🛒 Aquí!!!]({{< param buyurl >}})

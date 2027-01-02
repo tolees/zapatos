@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- MARRON
 - Clarks Sandals, Saltway Cove, Dark Brown Lea, 9 (Men)
+- MARRON
 - CLARKS
 
 [🛒 Comprar!!!]({{< param buyurl >}})

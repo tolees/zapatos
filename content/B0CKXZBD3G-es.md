@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Empeine de malla
-- Forro textil
-- Cordones elásticos y correa autoadherente
 - Mediasuela Bounce
 - Forro textil
 - Horma clásica
+- Empeine de malla
+- Forro textil
+- Cordones elásticos y correa autoadherente
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0CKXZBD3G{{</world>}}

@@ -30,9 +30,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Parte superior de piel sintética
 - Mediasuela con amortiguación para una pisada más cómoda
+- Forro textil
 - Horma clásica
 - Suela de goma
-- Forro textil
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BN6KFNTX{{</world>}}

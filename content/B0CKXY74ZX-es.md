@@ -28,14 +28,14 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Horma clásica
-- Suela de goma
-- Forro textil
-- Forro textil
 - Puntera reforzada
-- Contiene al menos un 20% de material reciclado
 - Empeine de piel
 - Cierre de cordones
+- Suela de goma
+- Contiene al menos un 20% de material reciclado
+- Horma clásica
+- Forro textil
+- Forro textil
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CKXY74ZX{{</world>}}

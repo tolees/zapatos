@@ -30,9 +30,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - 51898 OLBK
 - Caña baja
-- Artículo para usar todo el año
-- Oak Canyon - Verketta
 - Estilo masculino
+- Oak Canyon - Verketta
+- Artículo para usar todo el año
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B083PJW1VD{{</world>}}

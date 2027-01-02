@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Punta redonda
-- Sintético
-- Caucho
-- Adjuntar
 - Tanga
+- Sintético
+- Punta redonda
+- Adjuntar
 - Plano
+- Caucho
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0BGQ46T4X{{</world>}}

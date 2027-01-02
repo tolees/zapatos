@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Material superior: Material textil
-- Carretera
 - Zapatilla trail
+- Carretera
 - Material suela: Rubber
 
 [🛒 Comprar!!!]({{< param buyurl >}})

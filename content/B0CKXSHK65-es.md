@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Horma clásica
-- Suela Adiwear
 - Empeine textil
+- Suela Adiwear
 - Forro textil
+- Horma clásica
 - Mediasuela Cloudfoam Walk
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

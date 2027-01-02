@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Espuma de yoga
-- Vegano
-- Slip-Ins integrados
-- Nuestro planeta importa: reciclado
 - Lavable a máquina
+- Nuestro planeta importa: reciclado
+- Espuma de yoga
+- Slip-Ins integrados
+- Vegano
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0FDCRRVK3{{</world>}}

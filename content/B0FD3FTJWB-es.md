@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- __Plantilla: goma espuma de EVA reciclada
 - Material exterior: __ Correa superior TR con pin Roxy
 - Suela exterior: goma EVA reciclada con arte Roxy
-- __Plantilla: goma espuma de EVA reciclada
 - Material: materiales sin PVC
 
 [🛒 Aquí!!!]({{< param buyurl >}})

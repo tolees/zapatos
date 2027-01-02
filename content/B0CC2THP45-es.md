@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Aspecto y tacto clásicos
 - Flexibles
 - Clarks Sandals, Aristella Sun, Bright Red Lea, 7 (Women)
+- Aspecto y tacto clásicos
 - Cojín suave
 - Alta calidad
 

@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Material exterior: poliéster
 - Material interior: sintético
+- Material exterior: poliéster
 - Suela: Caucho
 
 [🛒 Comprar!!!]({{< param buyurl >}})
